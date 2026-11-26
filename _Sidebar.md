@@ -4,4 +4,4 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Commands](Commands)
-- [Troubleshooting](Troubleshooting)
+- [Building](Building)

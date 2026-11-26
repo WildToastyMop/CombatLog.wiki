@@ -11,7 +11,7 @@ When one player hits another, both are tagged for `combat.duration_seconds` (30 
 | [Installation](Installation) | Supported Minecraft versions, loaders and Java, and where the jar goes |
 | [Configuration](Configuration) | Every option, its default, and how values are written |
 | [Commands](Commands) | Editing the config in game, reloading, tagging players |
-| [Troubleshooting](Troubleshooting) | Behaviour that looks like a bug but is a setting |
+| [Building](Building) | Gradle tasks, building one version, running a dev server |
 
 ## Downloads
 
