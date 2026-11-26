@@ -17,7 +17,7 @@ Settings live in `config/combatlog.toml`, created on first start. Edit the file 
 | Option | Default | What it does |
 | --- | --- | --- |
 | `elytra` | `false` | Stops players starting elytra flight. Players already flying are not pulled down. |
-| `ender_pearls` | `false` | Stops tagged players throwing ender pearls, and a pearl already in the air is discarded when it lands instead of teleporting. Pearls are added to blocked items automatically, so there is no need to list them there. |
+| `ender_pearls` | `false` | Stops tagged players throwing ender pearls, and a pearl already in flight is removed when it hits instead of teleporting. Pearls are added to blocked items automatically, so there is no need to list them there. |
 | `blocked_items` | `[]` | Items that cannot be used while tagged, e.g. `["minecraft:firework_rocket"]`; only items with a right-click action are affected. `waystones:*` covers every item Waystones adds. |
 | `blocked_blocks` | `[]` | Blocks that cannot be right-clicked, e.g. `["minecraft:chest", "waystones:waystone"]`. `waystones:*` covers every block Waystones adds. Only right-click interactions are affected. |
 | `blocked_commands` | `[]` | Commands blocked while tagged, without the slash. Matches the first word only, so blocking `home` also blocks `home bed`. |
